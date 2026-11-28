@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>구름필름 · 무음 필름 카메라</title>
+<meta name="description" content="셔터음 없이 조용히, 오늘을 필름처럼. 필름 필터 카메라와 구름네컷.">
+<meta property="og:title" content="구름필름 · 무음 필름 카메라">
+<meta property="og:description" content="셔터음 없이 조용히, 오늘을 필름처럼.">
+<meta property="og:image" content="https://parkjangwon.github.io/gureumfilm-privacy/app/hero.jpg">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#f5f3ef; --fg:#2b2a28; --sub:#77736c; --line:#e3dfd8; --btn:#2b2a28; --btnfg:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#1c1b1a; --fg:#ece9e4; --sub:#a29d95; --line:#33312e; --btn:#ece9e4; --btnfg:#1c1b1a; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system, "Pretendard", "Noto Sans KR", sans-serif; }
+  main { max-width:480px; margin:0 auto; padding:36px 20px 48px; text-align:center; }
+  .icon { width:88px; height:88px; border-radius:22px; box-shadow:0 6px 20px rgba(0,0,0,.12); }
+  h1 { font-size:26px; margin:16px 0 4px; }
+  .tag { color:var(--sub); margin:0 0 24px; }
+  .hero { width:100%; border-radius:16px; display:block; margin:0 0 28px; }
+  .btn { display:block; padding:16px; border-radius:14px; background:var(--btn); color:var(--btnfg); text-decoration:none; font-weight:700; font-size:18px; }
+  .alt { display:inline-block; margin-top:14px; color:var(--sub); font-size:14px; }
+  ul { text-align:left; padding:0; list-style:none; margin:28px 0 0; border-top:1px solid var(--line); }
+  li { padding:12px 2px; border-bottom:1px solid var(--line); }
+  li b { display:block; } li span { color:var(--sub); font-size:14px; }
+  footer { margin-top:28px; font-size:13px; color:var(--sub); }
+  footer a { color:var(--sub); }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" alt="구름필름 아이콘">
+  <h1>구름필름</h1>
+  <p class="tag">셔터음 없이 조용히, 오늘을 필름처럼</p>
+  <img class="hero" src="hero.jpg" alt="">
+  <a id="get" class="btn" href="https://play.google.com/store/apps/details?id=org.parkjw.apps.gureumfilm">Google Play에서 받기</a>
+  <a class="alt" href="https://play.google.com/store/apps/details?id=org.parkjw.apps.gureumfilm">버튼이 안 되면 웹으로 열기</a>
+  <ul>
+    <li><b>무음 촬영</b><span>카페에서도, 도서관에서도 조용히</span></li>
+    <li><b>필름 필터 67가지</b><span>색온도 · 그레인 · 밝기까지 내 취향대로</span></li>
+    <li><b>구름네컷</b><span>사진관처럼 네 컷, 촬영 과정은 영상으로</span></li>
+    <li><b>내 사진은 내 폰에만</b><span>인터넷 권한 없음 · 가입 · 광고 없음</span></li>
+  </ul>
+  <footer>Android 전용 · <a href="../">개인정보처리방침</a></footer>
+</main>
+<script>
+  // 안드로이드에서는 Play 스토어 앱으로 바로 연다 (인앱 브라우저 대응). 실패하면 웹 주소로 넘어간다.
+  if (/Android/i.test(navigator.userAgent)) {
+    var web = "https://play.google.com/store/apps/details?id=org.parkjw.apps.gureumfilm";
+    document.getElementById("get").href =
+      "intent://details?id=org.parkjw.apps.gureumfilm#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=" + encodeURIComponent(web) + ";end";
+  }
+</script>
+</body>
+</html>
